@@ -1,0 +1,21 @@
+{
+  "patients": 297,
+  "test_patients": 60,
+  "k": 23,
+  "cv_accuracy": 0.836,
+  "cv_accuracy_without_scaling": 0.607,
+  "test_accuracy": 0.867,
+  "test_sensitivity": 0.786,
+  "test_specificity": 0.938,
+  "test_confusion_matrix": [
+    [
+      30,
+      2
+    ],
+    [
+      6,
+      22
+    ]
+  ],
+  "always_guess_healthy_accuracy": 0.533
+}
