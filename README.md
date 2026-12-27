@@ -1,4 +1,4 @@
-# Cardiokin
+# Cardiokin: heart disease prediction with nearest neighbours
 
 Predicts whether a patient has heart disease by comparing them with the most similar patients on record.
 
