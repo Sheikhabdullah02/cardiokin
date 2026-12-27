@@ -13,8 +13,6 @@ Predicts whether a patient has heart disease by comparing them with the most sim
 
 The number of similar patients was chosen on the training patients only, so the 60 test patients stay a fair check. With so few, the real accuracy could be several points higher or lower.
 
-This is a learning project, not a medical tool.
-
 ## Run it
 
 ```bash
@@ -26,6 +24,20 @@ python cardiokin.py
 ```
 
 It downloads the data the first time, then writes `results/results.json` and the chart.
+
+## Test it
+
+```bash
+python -m unittest
+```
+
+The three tests use made-up patients, so they need no download.
+
+## Limits
+
+- 60 test patients from one hospital is a small check. Other hospitals may differ.
+- It misses about one in five patients with heart disease.
+- This is a learning project, not a medical tool.
 
 ## Data
 
